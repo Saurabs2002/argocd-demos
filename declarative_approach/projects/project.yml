@@ -2,7 +2,7 @@ apiVersion: argoproj.io/v1alpha1 # API version for ArgoCD Projects
 kind: AppProject               # Kind is always AppProject for Projects
 metadata:
   name: frontend-team          # Name of the Project (unique within ArgoCD)
-  namespace: argocd            # Must always be created in ArgoCD's namespace
+  namespace: default            # Must always be created in ArgoCD's namespace
 spec:
   description: Project for frontend team apps   # Optional description
   sourceRepos:                 # Which Git repos are allowed for this Project
